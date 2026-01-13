@@ -1,5 +1,5 @@
 [project]
-name = "sg-mcp"
+name = "iflow-mcp_ast-grep_sg-mcp"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
